@@ -2683,6 +2683,49 @@ dialog.law-event-dialog{width:min(1140px,calc(100vw - 40px));max-width:none;max-
  .law-achievements-stats article{padding:16px;min-height:200px}
  .law-achievements-stats article>strong{font-size:clamp(34px,4vw,44px)}
  .law-achievements-track{grid-auto-columns:calc((100% - 20px)/2)}
+
+
+
+
+ div.law-achievements-stats.law-achievements-stats{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:14px;
+  }
+
+  div.law-achievements-stats.law-achievements-stats article{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    min-height:0;
+    padding:22px 20px;
+    border-radius:22px;
+  }
+
+  div.law-achievements-stats.law-achievements-stats article>strong{
+    margin:0 0 12px;
+    font-size:clamp(26px,7vw,32px);
+    line-height:1.15;
+    white-space:normal;
+  }
+
+  div.law-achievements-stats.law-achievements-stats h3{
+    margin:0 0 10px;
+    font-size:16px;
+    line-height:1.4;
+  }
+
+  div.law-achievements-stats.law-achievements-stats p{
+    margin:0;
+    font-size:13px;
+    line-height:1.55;
+  }
+
+  div.law-achievements-stats.law-achievements-stats p+p{
+    margin-top:8px;
+    padding-top:8px;
+    border-top:1px solid #e8eef3;
+  }
 }
 @media(max-width:800px){
  .law-achievements-intro{grid-template-columns:minmax(0,1fr);grid-template-areas:"copy" "hero" "stats";row-gap:28px}
