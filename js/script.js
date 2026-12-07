@@ -1193,6 +1193,13 @@ const facultyProfiles = [{ "id": "manju-koolwal", "name": "Dr. Ankit Bhargava", 
     start();
   }
 
+
+
+
+
+
+  
+
   // Faculty Profiles.
   function initFacultyProfiles() {
     const section = document.getElementById('faculty');
