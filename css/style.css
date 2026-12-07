@@ -3108,7 +3108,7 @@ dialog.law-event-dialog{width:min(1140px,calc(100vw - 40px));max-width:none;max-
  }
  #main-content .law-stack #law-activities-exposure .industry-visit-gallery>.visit-slide,
  #main-content .law-stack .law-activity-gallery>.law-activity-slide{
-  bottom:54px;
+  /* bottom:54px; */
  }
  #main-content .law-stack #law-activities-exposure .visit-slide figcaption,
  #main-content .law-stack .law-activity-slide figcaption{
