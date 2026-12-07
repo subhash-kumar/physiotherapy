@@ -4046,3 +4046,55 @@ button[aria-label*="next" i]:disabled{
  .hero .hero-rotator,.hero .hero-student{left:34%;height:77%}
  .hero .application-panel{width:36%;padding:20px 14px 24px}
 }
+
+
+@media (max-width: 900px) {
+
+  .law-stack {
+    --stack-h: auto;
+    --mobile-card-h: auto;
+  }
+
+  /* sticky/fixed-height hatao */
+  #main-content .law-stack > section:is(#law-exposure-section,
+                                        #law-advocacy-and-parliament,
+                                        #law-outreach-and-student-support,
+                                        #law-experts-and-faculty,
+                                        #law-celebrations-and-guests) {
+    position: relative;
+    top: auto;
+    display: block;
+    height: auto;
+    min-height: 0;
+    padding: 12px 0;
+    overflow: visible;
+    box-shadow: none;
+  }
+
+  /* card: height auto, image upar aur text niche */
+  #main-content .law-stack #law-activities-exposure.career-row,
+  #main-content .law-stack .law-activity-card {
+    height: auto;
+    min-height: 0;
+    grid-template-rows: auto auto;
+    overflow: hidden;
+  }
+
+  /* gallery: fixed ratio, height auto */
+  #main-content .law-stack #law-activities-exposure .industry-visit-gallery,
+  #main-content .law-stack .law-activity-gallery {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+
+  /* text: ab andar scroll nahi, pura text dikhega, page scroll chalega */
+  #main-content .law-stack #law-activities-exposure .career-copy,
+  #main-content .law-stack .law-activity-copy {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    overscroll-behavior: auto;
+    justify-content: flex-start;
+  }
+}
